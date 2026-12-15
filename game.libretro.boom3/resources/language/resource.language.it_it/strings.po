@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.boom3\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2020-01-30 03:06i\n"
-"PO-Revision-Date: 2026-12-07 11:06+0000\n"
+"PO-Revision-Date: 2026-12-12 08:31+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-boom3/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Doom 3 (boom3)"
@@ -39,7 +39,7 @@ msgstr "Inverti Asse Y"
 
 msgctxt "#30005"
 msgid "Quality Preset (requires core restart)"
-msgstr "Preimpostazione qualità (richiede il riavvio del core)"
+msgstr "Preimpostazione qualità (riavvio del core richiesto)"
 
 msgctxt "#30006"
 msgid "Mouse Sensitivity (Keyboard + Mouse mode)"
@@ -499,7 +499,7 @@ msgstr "Accecante (96x)"
 
 msgctxt "#30124"
 msgid "The engine lights a surface by multiplying light and albedo one channel at a time. Real light and pigment interact across a spectrum, and the per-channel product fails hardest where this game lives - a narrow, saturated light over a saturated surface. A 620nm flare on a cyan surface should give a dark red; the per-channel product gives a green. This mixes them in a basis fitted against spectral ground truth instead, which halves the colour error and stops opposing lights meeting in a muddy line. Blue light on a yellow surface goes from (0.10, 0.18, 0.10) to (0.13, 0.23, 0.18). Neutrals are unaffected by construction. Takes effect when programs next load."
-msgstr "Il motore illumina una superficie moltiplicando luce e albedo un canale alla volta. Luce e pigmento reali interagiscono lungo uno spettro, e il prodotto per canale fallisce soprattutto dove vive questo gioco: una luce stretta e satura su una superficie satura. Un bagliore a 620nm su una superficie ciano dovrebbe dare un rosso scuro; il prodotto per canale dà un verde. Questa opzione le mescola invece in una base adattata a una verità spettrale di riferimento, dimezzando l'errore di colore e impedendo che luci opposte si incontrino in una linea fangosa. La luce blu su una superficie gialla passa da (0,10, 0,18, 0,10) a (0,13, 0,23, 0,18). I neutri non sono toccati per costruzione. Ha effetto al successivo caricamento dei programmi."
+msgstr "Il motore illumina una superficie moltiplicando luce e albedo un canale alla volta. Luce e pigmento reali interagiscono lungo uno spettro, e il prodotto per canale fallisce soprattutto dove vive questo gioco: una luce stretta e satura su una superficie satura. Un bagliore a 620nm su una superficie ciano dovrebbe dare un rosso scuro; il prodotto per canale dà un verde. Questa opzione le mescola invece in una base adattata a una verità spettrale di riferimento, dimezzando l'errore di colore e impedendo che luci opposte si incontrino in una linea fangosa. La luce blu su una superficie gialla passa da (0.10, 0,18, 0,10) a (0.13, 0,23, 0,18). I neutri non sono toccati per costruzione. Ha effetto al successivo caricamento dei programmi."
 
 msgctxt "#30125"
 msgid "Scales the additive stages of materials - the glow layers on monitors, keypads and light panels - so they reach into the range above paper white. Without it a screen's texture white is 1.0, the same value a fully lit wall reaches, so it renders no brighter than the corridor around it; through ACES 2.0 at a 1000 nit peak that is 107 nits, where 1.5x reaches 159, 2x reaches 206 and 4x reaches 355. Only additive stages are affected, so diffuse surfaces and the overall brightness do not move. Needs a curve with headroom to spend - ACES 2.0 or Filmic Log show it most, Reinhard's soft knee least."
@@ -507,7 +507,7 @@ msgstr "Scala gli stadi additivi dei materiali (gli strati luminosi su monitor, 
 
 msgctxt "#30126"
 msgid "Slight (1.5x)"
-msgstr "Leggero (1,5x)"
+msgstr "Leggero (1.5x)"
 
 msgctxt "#30127"
 msgid "Subtle (2x)"
@@ -691,7 +691,7 @@ msgstr "-6 dB (massima gamma dinamica)"
 
 msgctxt "#30173"
 msgid "The viewing-environment compensation from the ACES 2.0 transform: dim is the reference assumption and the previous fixed behaviour; dark suits a lights-off room, average a bright one. Changing it re-solves the transform tables. Only affects the aces2full curve."
-msgstr "La compensazione dell'ambiente di visione della trasformazione ACES 2.0: 'dim' è il presupposto di riferimento e il comportamento fisso precedente; 'dark' si adatta a una stanza a luci spente, 'average' a una stanza luminosa. Cambiarla ricalcola le tabelle della trasformazione. Riguarda solo la curva aces2full."
+msgstr "La compensazione dell'ambiente di visione della trasformazione ACES 2.0: 'dim' è il presupposto di riferimento e il comportamento fisso precedente; 'dark' si adatta a una stanza a luci spente, 'average' a una stanza luminosa. Cambiarla ricalcola le tabelle della trasformazione. Riguarda solo la curva ACES2full."
 
 msgctxt "#30175"
 msgid "Rec.2020 (widest)"
@@ -715,23 +715,23 @@ msgstr "Dove inizia il tratto lineare di GT. Tutto ciò che sta sotto è il pied
 
 msgctxt "#30180"
 msgid "0.10 (short toe)"
-msgstr "0,10 (punta corta)"
+msgstr "0.10 (punta corta)"
 
 msgctxt "#30181"
 msgid "0.16"
-msgstr "0,16"
+msgstr "0.16"
 
 msgctxt "#30182"
 msgid "0.22 (default)"
-msgstr "0,22 (predefinito)"
+msgstr "0.22 (predefinito)"
 
 msgctxt "#30183"
 msgid "0.30"
-msgstr "0,30"
+msgstr "0.30"
 
 msgctxt "#30184"
 msgid "0.40 (long toe)"
-msgstr "0,40 (punta lunga)"
+msgstr "0.40 (punta lunga)"
 
 msgctxt "#30185"
 msgid "How much of the range stays perfectly linear before the shoulder takes over. Longer keeps mid-tones truer and bends later but more sharply; shorter starts easing into the highlights sooner. Only affects the GT (Uchimura) roll-off."
@@ -739,19 +739,19 @@ msgstr "Quanta parte dell'intervallo resta perfettamente lineare prima che suben
 
 msgctxt "#30186"
 msgid "0.20 (early shoulder)"
-msgstr "0,20 (spalla anticipata)"
+msgstr "0.20 (spalla anticipata)"
 
 msgctxt "#30187"
 msgid "0.40 (default)"
-msgstr "0,40 (predefinito)"
+msgstr "0.40 (predefinito)"
 
 msgctxt "#30188"
 msgid "0.50"
-msgstr "0,50"
+msgstr "0.50"
 
 msgctxt "#30189"
 msgid "0.70 (late shoulder)"
-msgstr "0,70 (spalla ritardata)"
+msgstr "0.70 (spalla ritardata)"
 
 msgctxt "#30190"
 msgid "Which of Sobotka's seven contrast curves Filmic Log uses. They are separately authored lookups rather than one curve with a knob, and what separates them is the low end - at a scene value of 0.002, the sort of dim specular a distant emergency light leaves on wet metal, Very Low returns 0.0078 where Very High returns 0.00001. Lower contrast lifts those highlights enough to tell matte armour from wet organic growth from a steel door while the room around them stays dark; higher contrast crushes them for a harder, more claustrophobic look. Base is Blender's default."
@@ -847,11 +847,11 @@ msgstr "Regola la sensibilità della visuale con il mouse quando si usa il dispo
 
 msgctxt "#30213"
 msgid "0.5 (Very Slow)"
-msgstr "0,5 (molto lenta)"
+msgstr "0.5 (molto lenta)"
 
 msgctxt "#30214"
 msgid "1.0 (Slow)"
-msgstr "1,0 (lenta)"
+msgstr "1.0 (lenta)"
 
 msgctxt "#30215"
 msgid "1.5"
@@ -867,7 +867,7 @@ msgstr "2.5"
 
 msgctxt "#30218"
 msgid "3.0 (Default)"
-msgstr "3,0 (predefinito)"
+msgstr "3.0 (predefinito)"
 
 msgctxt "#30219"
 msgid "4.0"
@@ -875,7 +875,7 @@ msgstr "4.0"
 
 msgctxt "#30220"
 msgid "5.0 (Fast)"
-msgstr "5,0 (veloce)"
+msgstr "5.0 (veloce)"
 
 msgctxt "#30221"
 msgid "6.0"
@@ -883,7 +883,7 @@ msgstr "6.0"
 
 msgctxt "#30222"
 msgid "8.0 (Very Fast)"
-msgstr "8,0 (molto veloce)"
+msgstr "8.0 (molto veloce)"
 
 msgctxt "#30223"
 msgid "punchy"
@@ -1059,7 +1059,7 @@ msgstr "Livello programma ARB2 (riavvio richiesto)"
 
 msgctxt "#30266"
 msgid "Which assembly programs the ARB2 renderer lights with. 'Auto' takes the highest tier the driver offers. 'ARB Assembly' is the stock ARB vertex/fragment program path every vendor runs, and the only tier outside NVIDIA's own driver; where the driver offers them it uploads each interaction's changed parameters in one call per program (EXT_gpu_program_parameters) and streams the frame's geometry through a persistently mapped ring with static geometry in shared buffers, drawing the same pixels. 'NVIDIA GPU Program 4' (GeForce 8 and later) hands each light interaction its parameters in one parameter-buffer update instead of a call per parameter, normalises the light vector exactly instead of through an 8-bit cube map, and skips the blend for pixels a light cannot reach. 'NVIDIA GPU Program 5' (GeForce 400 and later) draws each light's interactions as multi-draw-indirect batches from shared vertex buffers, with every draw's parameters read by the GPU straight from a persistently mapped ring and its textures from a per-batch texture array: a handful of calls per batch instead of a dozen per draw; where the driver has geometry programs, global stores and transform feedback it also builds dynamic shadow volumes on the GPU, the same triangles the CPU would. A tier the driver lacks falls back to the next one down. ARB2 renderer only."
-msgstr "Con quali programmi assembly il renderer ARB2 illumina la scena. 'Auto' prende il livello più alto offerto dal driver. 'ARB Assembly' è il percorso standard dei programmi ARB vertex/fragment che ogni produttore esegue, e l'unico livello fuori dal driver proprio di NVIDIA; dove il driver le offre carica i parametri modificati di ogni interazione in una sola chiamata per programma (EXT_gpu_program_parameters) e trasmette la geometria del fotogramma attraverso un anello mappato in modo persistente, con la geometria statica in buffer condivisi, disegnando gli stessi pixel. 'NVIDIA GPU Program 4' (GeForce 8 e successive) dà a ogni interazione di luce i suoi parametri con un solo aggiornamento di parameter-buffer invece di una chiamata per parametro, normalizza esattamente il vettore della luce invece di usare una cube map a 8 bit e salta il blending per i pixel che una luce non può raggiungere. 'NVIDIA GPU Program 5' (GeForce 400 e successive) disegna le interazioni di ogni luce come batch multi-draw-indirect da vertex buffer condivisi, con i parametri di ogni disegno letti dalla GPU direttamente da un anello mappato in modo persistente e le sue texture da un array di texture per batch: una manciata di chiamate per batch invece di una dozzina per disegno; dove il driver ha geometry program, scritture globali e transform feedback costruisce anche sulla GPU i volumi d'ombra dinamici, con gli stessi triangoli che avrebbe prodotto la CPU. Un livello che il driver non ha ripiega su quello inferiore. Solo renderer ARB2."
+msgstr "Con quali programmi assembly il renderer ARB2 illumina la scena. 'Auto' prende il livello più alto offerto dal driver. 'ARB Assembly' è il percorso standard dei programmi ARB vertex/fragment che ogni produttore esegue, e l'unico livello fuori dal driver proprio di NVIDIA; dove il driver le offre carica i parametri modificati di ogni interazione in una sola chiamata per programma (EXT_GPU_program_parameters) e trasmette la geometria del fotogramma attraverso un anello mappato in modo persistente, con la geometria statica in buffer condivisi, disegnando gli stessi pixel. 'NVIDIA GPU Program 4' (GeForce 8 e successive) dà a ogni interazione di luce i suoi parametri con un solo aggiornamento di parameter-buffer invece di una chiamata per parametro, normalizza esattamente il vettore della luce invece di usare una cube map a 8 bit e salta il blending per i pixel che una luce non può raggiungere. 'NVIDIA GPU Program 4' (GeForce 400 e successive) disegna le interazioni di ogni luce come batch multi-draw-indirect da vertex buffer condivisi, con i parametri di ogni disegno letti dalla GPU direttamente da un anello mappato in modo persistente e le sue texture da un array di texture per batch: una manciata di chiamate per batch invece di una dozzina per disegno; dove il driver ha geometry program, scritture globali e transform feedback costruisce anche sulla GPU i volumi d'ombra dinamici, con gli stessi triangoli che avrebbe prodotto la CPU. Un livello che il driver non ha ripiega su quello inferiore. Solo renderer ARB2."
 
 msgctxt "#30267"
 msgid "ARB Assembly"
@@ -1156,23 +1156,3 @@ msgstr "Auto (quella del display, altrimenti P3-D65)"
 #~ msgctxt "#30000"
 #~ msgid "Settings"
 #~ msgstr "Impostazioni"
-
-#~ msgctxt "#30050"
-#~ msgid "Choose the desired frame rate."
-#~ msgstr ""
-
-#~ msgctxt "#30078"
-#~ msgid "24-bit is the standard XRGB8888 output. 30-bit Color (HDR) renders into a 10-bit surface and emits HDR10 (PQ, Rec.2020): use with the frontend's HDR output enabled on an HDR display. The conversion honors the frontend's paper white, peak luminance, and Colour Boost settings, and dithers the 10-bit quantization. 24-bit tone-mapped runs that same scene pipeline - curves, bloom, every enhancement - encoded to the stock 24-bit surface: the full transform family on any SDR display, with no HDR frontend support needed."
-#~ msgstr ""
-
-#~ msgctxt "#30081"
-#~ msgid "30-bit Color (HDR)"
-#~ msgstr ""
-
-#~ msgctxt "#30129"
-#~ msgid "Overrides the peak brightness the frontend reports. ACES 2.0's tone scale is parameterised by this single number and rebuilds when it moves, so it retargets the whole transform rather than just scaling the output - mid grey lands on 10.0 nits at a 100 nit peak, 14.5 at 1000 and 17.8 at 10000, with the roll-off adjusting to match. Leave on Auto unless the frontend reports nothing, in which case it falls back to 1000, or unless your display's real peak differs from what it claims. Only the full ACES 2.0 transform uses it; the other roll-offs have no notion of an absolute peak. HDR10 output only: the 24-bit tone-mapped mode fixes the display at the 100-nit SDR reference."
-#~ msgstr ""
-
-#~ msgctxt "#30174"
-#~ msgid "Which gamut the full ACES 2.0 transform compresses colour toward. Its gamut compression works by pulling out-of-range colour onto a boundary, so the boundary should be the one the display actually has. Most HDR displays are close to P3, which covers about 72% of Rec.2020 - leaving this at Rec.2020 on such a panel means the compression stops short and the panel clips the difference itself, which is the harsh clipping the transform exists to avoid. Rec.709 is for an SDR-gamut display. Only affects the full transform; no other roll-off has a gamut to limit to."
-#~ msgstr ""
