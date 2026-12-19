@@ -7,8 +7,8 @@ msgstr ""
 "Project-Id-Version: game.libretro.boom3\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2020-01-30 03:06i\n"
-"PO-Revision-Date: 2026-12-17 03:59+0000\n"
-"Last-Translator: Automatic translation add-on <noreply-addon-autotranslate@weblate.org>\n"
+"PO-Revision-Date: 2026-12-19 09:53+0000\n"
+"Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-boom3/it_it/>\n"
 "Language: it_it\n"
 "MIME-Version: 1.0\n"
@@ -27,15 +27,15 @@ msgstr "boom3 è un port del codice sorgente del codebase di Doom 3.[CR][CR]Cons
 
 msgctxt "#30001"
 msgid "Frame rate (Restart Required)"
-msgstr "Framerate (riavvio)"
+msgstr "Frame rate (riavvio richiesto)"
 
 msgctxt "#30002"
 msgid "Internal resolution (Restart Required)"
-msgstr "Risoluzione interna (riavvio)"
+msgstr "Risoluzione interna (riavvio richiesto)"
 
 msgctxt "#30003"
 msgid "Invert Y Axis"
-msgstr "Inverti Asse Y"
+msgstr "Inverti asse Y"
 
 msgctxt "#30005"
 msgid "Quality Preset (requires core restart)"
@@ -103,7 +103,7 @@ msgstr "Audio: HRTF (cuffie)"
 
 msgctxt "#30022"
 msgid "Unlocked Framerate (Restart Required)"
-msgstr "Framerate sbloccato (riavvio richiesto)"
+msgstr "Frame rate sbloccato (riavvio richiesto)"
 
 msgctxt "#30023"
 msgid "Specular Falloff Shape"
@@ -215,7 +215,7 @@ msgstr "Ricostruisce a ogni fotogramma renderizzato i volumi d'ombra delle luci 
 
 msgctxt "#30050"
 msgid "Choose the desired frame rate."
-msgstr ""
+msgstr "Scegli il frame rate desiderato."
 
 msgctxt "#30051"
 msgid "Auto"
@@ -295,7 +295,7 @@ msgstr "360fps"
 
 msgctxt "#30070"
 msgid "How framerates above 60 are reached. Interpolation is the classic arrangement and the default: the simulation runs at 60 Hz and the presentation is smoothed between tics. Fixed simulates at the output framerate instead, so every frame drawn is a frame simulated and input is acted on sooner - around 4 ms of average wait at 120 Hz against 8.3 at 60. Fixed costs proportionally more CPU, disables multiplayer, and its savegames are not interchangeable with Interpolation ones: the load menu marks those with the rate they were taken at and will not load them. Applied at startup."
-msgstr "Come si raggiungono framerate superiori a 60. L'interpolazione è la soluzione classica e quella predefinita: la simulazione gira a 60 Hz e la presentazione viene ammorbidita tra un tic e l'altro. 'Fisso' simula invece al framerate di uscita, quindi ogni fotogramma disegnato è un fotogramma simulato e l'input viene eseguito prima: circa 4 ms di attesa media a 120 Hz contro 8,3 a 60. 'Fisso' costa proporzionalmente più CPU, disabilita il multiplayer e i suoi salvataggi non sono intercambiabili con quelli dell'Interpolazione: il menu di caricamento li contrassegna con la frequenza a cui sono stati creati e non li carica. Applicata all'avvio."
+msgstr "Come si raggiungono frame rate superiori a 60. 'Interpolazione' è la soluzione classica e quella predefinita: la simulazione gira a 60 Hz e la presentazione viene ammorbidita tra un tic e l'altro. 'Fisso' simula invece al frame rate di uscita, quindi ogni fotogramma disegnato è un fotogramma simulato e l'input viene eseguito prima: circa 4 ms di attesa media a 120 Hz contro 8,3 a 60. 'Fisso' costa proporzionalmente più CPU, disabilita il multiplayer e i suoi salvataggi non sono intercambiabili con quelli di 'Interpolazione': il menu di caricamento li contrassegna con la frequenza a cui sono stati creati e non li carica. Applicata all'avvio."
 
 msgctxt "#30071"
 msgid "Interpolation"
@@ -327,7 +327,7 @@ msgstr "96kHz"
 
 msgctxt "#30078"
 msgid "24-bit is the standard XRGB8888 output. 30-bit Color (HDR) renders into a 10-bit surface and emits HDR10 (PQ, Rec.2020): use with the frontend's HDR output enabled on an HDR display. The conversion honors the frontend's paper white, peak luminance, and Colour Boost settings, and dithers the 10-bit quantization. 24-bit tone-mapped runs that same scene pipeline - curves, bloom, every enhancement - encoded to the stock 24-bit surface: the full transform family on any SDR display, with no HDR frontend support needed."
-msgstr ""
+msgstr "24 bit è l'uscita standard XRGB8888. Colore a 30 bit (HDR) renderizza su una superficie a 10 bit ed emette HDR10 (PQ, Rec.2020): da usare con l'uscita HDR del frontend abilitata su un display HDR. La conversione rispetta le impostazioni del frontend per bianco carta, luminanza di picco e Colour Boost, ed esegue il dithering della quantizzazione a 10 bit. 24 bit con tone mapping esegue la stessa pipeline di scena (curve, bloom, ogni miglioramento) codificata nella superficie standard a 24 bit: l'intera famiglia di trasformazioni su qualsiasi display SDR, senza bisogno del supporto HDR nel frontend."
 
 msgctxt "#30079"
 msgid "24-bit (Standard)"
@@ -371,7 +371,7 @@ msgstr "Disabilitato"
 
 msgctxt "#30089"
 msgid "When a pixel is too bright for the buffer, roll it off toward its own luminance instead of clipping each colour channel separately. Per-channel clipping changes the colour of anything overbright - stacked fire, muzzle flashes and coolant glows drift toward whichever channel saturated first, which is where the magenta and cyan fringes on bright effects come from. Rolling off toward luminance keeps the hue and lets the pixel fade to white the way a real highlight does. Costs about ten extra shader instructions per fragment. No effect with True Multi-Pass Blending on a float buffer, which has no ceiling to roll off against."
-msgstr "Quando un pixel è troppo luminoso per il buffer, lo sfuma verso la propria luminanza invece di tagliare separatamente ogni canale di colore. Il taglio per canale cambia il colore di qualsiasi cosa sia sovraesposta: fuoco sovrapposto, lampi di bocca da fuoco e bagliori del refrigerante deviano verso il canale che satura per primo, ed è da qui che vengono le frange magenta e ciano sugli effetti luminosi. Lo sfumare verso la luminanza mantiene la tinta e permette al pixel di sfumare verso il bianco come fa una vera alta luce. Costa circa dieci istruzioni shader in più per frammento. Nessun effetto con il True Multi-Pass Blending su un buffer float, che non ha un tetto rispetto al quale sfumare."
+msgstr "Quando un pixel è troppo luminoso per il buffer, lo sfuma verso la propria luminanza invece di tagliare separatamente ogni canale di colore. Il taglio per canale cambia il colore di qualsiasi cosa sia sovraesposta: fuoco sovrapposto, lampi di bocca da fuoco e bagliori del refrigerante deviano verso il canale che satura per primo, ed è da qui che vengono le frange magenta e ciano sugli effetti luminosi. Lo sfumare verso la luminanza mantiene la tinta e permette al pixel di sfumare verso il bianco come fa una vera alta luce. Costa circa dieci istruzioni shader in più per frammento. Nessun effetto con la fusione multi-passaggio reale su un buffer float, che non ha un tetto rispetto al quale sfumare."
 
 msgctxt "#30090"
 msgid "Preserves overbright lighting in 30-bit HDR mode. The scene is encoded at half intensity so light sums that previously clamped at white survive into the buffer, and the output pass restores scale - clipped highlights (stacked lights, muzzle flashes, specular sums) regain their shape and land above paper white. HUD and menus stay at exactly paper white. Costs exactly one bit of the 10-bit scene buffer, everywhere and not just in shadows: the scene occupies 512 of 1024 codes, and the output dither cannot recover it, because the expand happens before the decode so each surviving code is already two output codes wide. FP16 scene precision is the better answer if your GPU supports it (any desktop GPU does) and makes this option unnecessary - it is automatically bypassed there. No effect in 24-bit mode."
@@ -447,7 +447,7 @@ msgstr "2x2 (4 campioni per pixel)"
 
 msgctxt "#30108"
 msgid "Splits red and blue slightly apart toward the edges of the frame, the way a lens does when it focuses different wavelengths at different magnifications. It grows with the square of distance from the centre, so the middle of the screen stays clean and only the corners fringe. At 4K the corner shifts by about 3 pixels on Subtle, 6 on Strong and 12 on Heavy; a quarter of the way out from the centre even Heavy is about a quarter of a pixel, which is the point - a lens is sharpest where you are looking. In this game the centre is usually the subject and the corners are usually dark or bloomed, so the effect reads as a soft anamorphic edge rather than an obvious split. The offset is a fixed fraction of the frame rather than a pixel count, so it stays the same artifact at any resolution, which is what a lens does. This is a lens artifact, not a film one, and it is separate from Halation for that reason; they are often used together but they come from different parts of a camera."
-msgstr "Separa leggermente rosso e blu verso i bordi del fotogramma, come fa un obiettivo quando mette a fuoco lunghezze d'onda diverse con ingrandimenti diversi. Cresce con il quadrato della distanza dal centro, quindi il centro dello schermo resta pulito e solo gli angoli presentano frange. A 4K lo spostamento all'angolo è di circa 3 pixel con lieve, 6 con forte e 12 con intenso; a un quarto di distanza dal centro anche intenso è circa un quarto di pixel, ed è proprio questo il punto: un obiettivo è più nitido dove stai guardando. In questo gioco il centro è di solito il soggetto e gli angoli sono di solito scuri o sovraesposti, quindi l'effetto appare come un morbido bordo anamorfico più che come una divisione evidente. Lo scostamento è una frazione fissa del fotogramma e non un numero di pixel, quindi resta lo stesso artefatto a qualsiasi risoluzione, come fa un obiettivo. È un artefatto dell'obiettivo, non della pellicola, e per questo è separato dall'Alone; spesso si usano insieme ma provengono da parti diverse di una fotocamera."
+msgstr "Separa leggermente rosso e blu verso i bordi del fotogramma, come fa un obiettivo quando mette a fuoco lunghezze d'onda diverse con ingrandimenti diversi. Cresce con il quadrato della distanza dal centro, quindi il centro dello schermo resta pulito e solo gli angoli presentano frange. A 4K lo spostamento all'angolo è di circa 3 pixel con lieve, 6 con forte e 12 con intenso; a un quarto di distanza dal centro anche intenso è circa un quarto di pixel, ed è proprio questo il punto: un obiettivo è più nitido dove stai guardando. In questo gioco il centro è di solito il soggetto e gli angoli sono di solito scuri o sovraesposti, quindi l'effetto appare come un morbido bordo anamorfico più che come una divisione evidente. Lo scostamento è una frazione fissa del fotogramma e non un numero di pixel, quindi resta lo stesso artefatto a qualsiasi risoluzione, come fa un obiettivo. È un artefatto dell'obiettivo, non della pellicola, e per questo è separato da Halazione; spesso si usano insieme ma provengono da parti diverse di una fotocamera."
 
 msgctxt "#30109"
 msgid "Subtle (3px corner at 4K)"
@@ -479,7 +479,7 @@ msgstr "Sostituisce le due scale di sfocatura fisse dell'HDR Bloom con una piram
 
 msgctxt "#30116"
 msgid "How much brightness the bloom extraction is allowed to carry. The bright pass limits what it extracts before blurring it, so a single-texel specular spike cannot flicker the whole halo frame to frame. That limit was set when the scene was clamped at 1.0, and it caps every extraction below 1: a lamp at 4 and a lamp at 64 both bloom at roughly 0.8, so brightness stops mattering. Widening it keeps the anti-flicker property but lets a brighter source bloom brighter - at Wide a source at 4 extracts 2.0 instead of 0.8. Needs a curve with headroom to show it, so ACES 2.0 and Filmic Log benefit most and Reinhard least."
-msgstr "Quanta luminosità può trasportare l'estrazione del bloom. Il passaggio di luminosità limita ciò che estrae prima di sfocarlo, così un singolo picco speculare di un texel non può far sfarfallare l'intero alone da un fotogramma all'altro. Quel limite fu fissato quando la scena era limitata a 1,0 e limita ogni estrazione sotto 1: una lampada a 4 e una lampada a 64 fanno entrambe bloom a circa 0,8, quindi la luminosità smette di contare. Ampliarlo mantiene la proprietà anti-sfarfallio ma permette a una sorgente più luminosa di fare un bloom più luminoso: a ampio una sorgente a 4 estrae 2,0 invece di 0,8. Serve una curva con margine per mostrarlo, quindi ACES 2.0 e Filmic Log ne beneficiano di più e Reinhard di meno."
+msgstr "Quanta luminosità può portare l'estrazione del bloom. Il passaggio di luminosità limita ciò che estrae prima di sfocarlo, così un singolo picco speculare di un texel non può far sfarfallare l'intero alone da un fotogramma all'altro. Quel limite è stato fissato quando la scena era limitata a 1,0 e limita ogni estrazione sotto 1: una lampada a 4 e una lampada a 64 fanno entrambe bloom a circa 0,8, quindi la luminosità smette di contare. Ampliarlo mantiene la proprietà anti-sfarfallio ma permette a una sorgente più luminosa di fare un bloom più luminoso: con Ampio una sorgente a 4 estrae 2,0 invece di 0,8. Serve una curva con margine per mostrarlo, quindi ACES 2.0 e Filmic Log ne beneficiano di più e Reinhard di meno."
 
 msgctxt "#30117"
 msgid "Standard (clamped)"
@@ -511,7 +511,7 @@ msgstr "Accecante (96x)"
 
 msgctxt "#30124"
 msgid "The engine lights a surface by multiplying light and albedo one channel at a time. Real light and pigment interact across a spectrum, and the per-channel product fails hardest where this game lives - a narrow, saturated light over a saturated surface. A 620nm flare on a cyan surface should give a dark red; the per-channel product gives a green. This mixes them in a basis fitted against spectral ground truth instead, which halves the colour error and stops opposing lights meeting in a muddy line. Blue light on a yellow surface goes from (0.10, 0.18, 0.10) to (0.13, 0.23, 0.18). Neutrals are unaffected by construction. Takes effect when programs next load."
-msgstr "Il motore illumina una superficie moltiplicando luce e albedo un canale alla volta. Luce e pigmento reali interagiscono lungo uno spettro, e il prodotto per canale fallisce soprattutto dove vive questo gioco: una luce stretta e satura su una superficie satura. Un bagliore a 620nm su una superficie ciano dovrebbe dare un rosso scuro; il prodotto per canale dà un verde. Questa opzione le mescola invece in una base adattata a una verità spettrale di riferimento, dimezzando l'errore di colore e impedendo che luci opposte si incontrino in una linea fangosa. La luce blu su una superficie gialla passa da (0.10, 0,18, 0,10) a (0.13, 0,23, 0,18). I neutri non sono toccati per costruzione. Ha effetto al successivo caricamento dei programmi."
+msgstr "Il motore illumina una superficie moltiplicando luce e albedo un canale alla volta. Luce e pigmento reali interagiscono lungo uno spettro, e il prodotto per canale fallisce soprattutto dove vive questo gioco: una luce stretta e satura su una superficie satura. Un bagliore a 620nm su una superficie ciano dovrebbe dare un rosso scuro; il prodotto per canale dà un verde. Questa opzione le mescola invece in una base adattata a una verità spettrale di riferimento, dimezzando l'errore di colore e impedendo che luci opposte si incontrino in una linea fangosa. La luce blu su una superficie gialla passa da (0.10, 0.18, 0.10) a (0.13, 0.23, 0.18). I neutri non sono toccati per costruzione. Ha effetto al successivo caricamento dei programmi."
 
 msgctxt "#30125"
 msgid "Scales the additive stages of materials - the glow layers on monitors, keypads and light panels - so they reach into the range above paper white. Without it a screen's texture white is 1.0, the same value a fully lit wall reaches, so it renders no brighter than the corridor around it; through ACES 2.0 at a 1000 nit peak that is 107 nits, where 1.5x reaches 159, 2x reaches 206 and 4x reaches 355. Only additive stages are affected, so diffuse surfaces and the overall brightness do not move. Needs a curve with headroom to spend - ACES 2.0 or Filmic Log show it most, Reinhard's soft knee least."
@@ -531,7 +531,7 @@ msgstr "Forte (4x)"
 
 msgctxt "#30129"
 msgid "Overrides the peak brightness the frontend reports. ACES 2.0's tone scale is parameterised by this single number and rebuilds when it moves, so it retargets the whole transform rather than just scaling the output - mid grey lands on 10.0 nits at a 100 nit peak, 14.5 at 1000 and 17.8 at 10000, with the roll-off adjusting to match. Leave on Auto unless the frontend reports nothing, in which case it falls back to 1000, or unless your display's real peak differs from what it claims. Only the full ACES 2.0 transform uses it; the other roll-offs have no notion of an absolute peak. HDR10 output only: the 24-bit tone-mapped mode fixes the display at the 100-nit SDR reference."
-msgstr ""
+msgstr "Sostituisce la luminosità di picco riportata dal frontend. La scala tonale di ACES 2.0 è parametrizzata da questo singolo numero e viene ricostruita quando cambia, perciò ridefinisce l'intera trasformazione invece di scalare soltanto l'uscita: il grigio medio cade a 10,0 nit con un picco di 100 nit, a 14,5 con 1000 e a 17,8 con 10000, con il roll-off che si adatta di conseguenza. Lascia Auto a meno che il frontend non riporti nulla, nel qual caso si ripiega su 1000, o a meno che il picco reale del tuo display non differisca da quello dichiarato. Lo usa solo la trasformazione ACES 2.0 completa; gli altri roll-off non hanno il concetto di picco assoluto. Solo uscita HDR10: la modalità a 24 bit con tone mapping fissa il display al riferimento SDR di 100 nit."
 
 msgctxt "#30130"
 msgid "Auto (ask the frontend)"
@@ -679,7 +679,7 @@ msgstr "Schlick (classico)"
 
 msgctxt "#30166"
 msgid "What happens to a mix that runs past full scale. Doom 3 mixes hot, and the classic behaviour is a soft-knee saturator that bends every sample above three quarters of full scale on its own - it does not turn loud passages down, it distorts them. Limiter computes a gain from the signal envelope instead and rides it smoothly, so the waveform keeps its shape and only its level moves: measured on a tone driven 40% past full scale, distortion falls from 14.3% to 0.93%. Quiet material is untouched either way, bit for bit. Costs about 0.02% of audio processing time. Applies to the 32-bit float output path only."
-msgstr "Che cosa succede a un mix che supera il fondo scala. Doom 3 mixa forte, e il comportamento classico è un saturatore a soft knee che piega da sé ogni campione sopra i tre quarti del fondo scala: non abbassa i passaggi forti, li distorce. Limiter invece calcola un guadagno dall'inviluppo del segnale e lo segue dolcemente, così la forma d'onda mantiene la sua forma e si sposta solo il suo livello: misurato su un tono spinto del 40% oltre il fondo scala, la distorsione scende dal 14,3% allo 0,93%. Il materiale silenzioso non viene toccato in entrambi i casi, bit per bit. Costa circa lo 0,02% del tempo di elaborazione audio. Si applica solo al percorso di uscita float a 32 bit."
+msgstr "Che cosa succede a un mix che supera il fondo scala. Doom 3 mixa forte, e il comportamento classico è un saturatore a soft knee che piega da sé ogni campione sopra i tre quarti del fondo scala: non abbassa i passaggi forti, li distorce. 'Limitatore di picco' invece calcola un guadagno dall'inviluppo del segnale e lo segue dolcemente, così la forma d'onda mantiene la sua forma e si sposta solo il suo livello: misurato su un tono spinto del 40% oltre il fondo scala, la distorsione scende dal 14,3% allo 0,93%. Il materiale silenzioso non viene toccato in entrambi i casi, bit per bit. Costa circa lo 0,02% del tempo di elaborazione audio. Si applica solo al percorso di uscita float a 32 bit."
 
 msgctxt "#30167"
 msgid "Soft Knee (Classic)"
@@ -707,11 +707,11 @@ msgstr "-6 dB (massima gamma dinamica)"
 
 msgctxt "#30173"
 msgid "The viewing-environment compensation from the ACES 2.0 transform: dim is the reference assumption and the previous fixed behaviour; dark suits a lights-off room, average a bright one. Changing it re-solves the transform tables. Only affects the aces2full curve."
-msgstr "La compensazione dell'ambiente di visione della trasformazione ACES 2.0: 'dim' è il presupposto di riferimento e il comportamento fisso precedente; 'dark' si adatta a una stanza a luci spente, 'average' a una stanza luminosa. Cambiarla ricalcola le tabelle della trasformazione. Riguarda solo la curva ACES2full."
+msgstr "La compensazione dell'ambiente di visione della trasformazione ACES 2.0: 'dim' è il presupposto di riferimento e il comportamento fisso precedente; 'dark' si adatta a una stanza a luci spente, 'average' a una stanza luminosa. Cambiarla ricalcola le tabelle della trasformazione. Riguarda solo la curva aces2full."
 
 msgctxt "#30174"
 msgid "Which gamut the full ACES 2.0 transform compresses colour toward. Its gamut compression works by pulling out-of-range colour onto a boundary, so the boundary should be the one the display actually has. Most HDR displays are close to P3, which covers about 72% of Rec.2020 - leaving this at Rec.2020 on such a panel means the compression stops short and the panel clips the difference itself, which is the harsh clipping the transform exists to avoid. Rec.709 is for an SDR-gamut display. Only affects the full transform; no other roll-off has a gamut to limit to."
-msgstr ""
+msgstr "Verso quale gamut la trasformazione ACES 2.0 completa comprime il colore. La sua compressione del gamut funziona portando il colore fuori intervallo su un confine, quindi il confine dovrebbe essere quello che il display ha davvero. La maggior parte dei display HDR è vicina al P3, che copre circa il 72% del Rec.2020: lasciare Rec.2020 su un tale pannello significa che la compressione si ferma prima e il pannello taglia da sé la differenza, ed è proprio il taglio brusco che la trasformazione esiste per evitare. Rec.709 è per un display con gamut SDR. Riguarda solo la trasformazione completa; nessun altro roll-off ha un gamut a cui limitarsi."
 
 msgctxt "#30175"
 msgid "Rec.2020 (widest)"
@@ -859,7 +859,7 @@ msgstr "Ultra"
 
 msgctxt "#30211"
 msgid "Invert the right analog stick's Y axis."
-msgstr "Inverte l'asse Y dell'analogico destro."
+msgstr "Inverte l'asse Y della levetta analogica destra."
 
 msgctxt "#30212"
 msgid "Adjust mouse look sensitivity when using the Keyboard + Mouse input device. Higher values = faster camera movement. Has no effect in gamepad modes."
@@ -907,7 +907,7 @@ msgstr "8.0 (molto veloce)"
 
 msgctxt "#30223"
 msgid "punchy"
-msgstr "Punchy"
+msgstr "punchy"
 
 msgctxt "#30224"
 msgid "320x240"
@@ -1079,7 +1079,7 @@ msgstr "Livello programma ARB2 (riavvio richiesto)"
 
 msgctxt "#30266"
 msgid "Which assembly programs the ARB2 renderer lights with. 'Auto' takes the highest tier the driver offers. 'ARB Assembly' is the stock ARB vertex/fragment program path every vendor runs, and the only tier outside NVIDIA's own driver; where the driver offers them it uploads each interaction's changed parameters in one call per program (EXT_gpu_program_parameters) and streams the frame's geometry through a persistently mapped ring with static geometry in shared buffers, drawing the same pixels. 'NVIDIA GPU Program 4' (GeForce 8 and later) hands each light interaction its parameters in one parameter-buffer update instead of a call per parameter, normalises the light vector exactly instead of through an 8-bit cube map, and skips the blend for pixels a light cannot reach. 'NVIDIA GPU Program 5' (GeForce 400 and later) draws each light's interactions as multi-draw-indirect batches from shared vertex buffers, with every draw's parameters read by the GPU straight from a persistently mapped ring and its textures from a per-batch texture array: a handful of calls per batch instead of a dozen per draw; where the driver has geometry programs, global stores and transform feedback it also builds dynamic shadow volumes on the GPU, the same triangles the CPU would. A tier the driver lacks falls back to the next one down. ARB2 renderer only."
-msgstr "Con quali programmi assembly il renderer ARB2 illumina la scena. 'Auto' prende il livello più alto offerto dal driver. 'ARB Assembly' è il percorso standard dei programmi ARB vertex/fragment che ogni produttore esegue, e l'unico livello fuori dal driver proprio di NVIDIA; dove il driver le offre carica i parametri modificati di ogni interazione in una sola chiamata per programma (EXT_GPU_program_parameters) e trasmette la geometria del fotogramma attraverso un anello mappato in modo persistente, con la geometria statica in buffer condivisi, disegnando gli stessi pixel. 'NVIDIA GPU Program 4' (GeForce 8 e successive) dà a ogni interazione di luce i suoi parametri con un solo aggiornamento di parameter-buffer invece di una chiamata per parametro, normalizza esattamente il vettore della luce invece di usare una cube map a 8 bit e salta il blending per i pixel che una luce non può raggiungere. 'NVIDIA GPU Program 4' (GeForce 400 e successive) disegna le interazioni di ogni luce come batch multi-draw-indirect da vertex buffer condivisi, con i parametri di ogni disegno letti dalla GPU direttamente da un anello mappato in modo persistente e le sue texture da un array di texture per batch: una manciata di chiamate per batch invece di una dozzina per disegno; dove il driver ha geometry program, scritture globali e transform feedback costruisce anche sulla GPU i volumi d'ombra dinamici, con gli stessi triangoli che avrebbe prodotto la CPU. Un livello che il driver non ha ripiega su quello inferiore. Solo renderer ARB2."
+msgstr "Con quali programmi assembly il renderer ARB2 illumina la scena. 'Auto' prende il livello più alto offerto dal driver. 'ARB Assembly' è il percorso standard dei programmi ARB vertex/fragment che ogni produttore esegue, e l'unico livello fuori dal driver proprio di NVIDIA; dove il driver le offre carica i parametri modificati di ogni interazione in una sola chiamata per programma (EXT_gpu_program_parameters) e trasmette la geometria del fotogramma attraverso un anello mappato in modo persistente, con la geometria statica in buffer condivisi, disegnando gli stessi pixel. 'NVIDIA GPU Program 4' (GeForce 8 e successive) dà a ogni interazione di luce i suoi parametri con un solo aggiornamento di parameter-buffer invece di una chiamata per parametro, normalizza esattamente il vettore della luce invece di usare una cube map a 8 bit e salta il blending per i pixel che una luce non può raggiungere. 'NVIDIA GPU Program 5' (GeForce 400 e successive) disegna le interazioni di ogni luce come batch multi-draw-indirect da vertex buffer condivisi, con i parametri di ogni disegno letti dalla GPU direttamente da un anello mappato in modo persistente e le sue texture da un array di texture per batch: una manciata di chiamate per batch invece di una dozzina per disegno; dove il driver ha geometry program, scritture globali e transform feedback costruisce anche sulla GPU i volumi d'ombra dinamici, con gli stessi triangoli che avrebbe prodotto la CPU. Un livello che il driver non ha ripiega su quello inferiore. Solo renderer ARB2."
 
 msgctxt "#30267"
 msgid "ARB Assembly"
@@ -1119,7 +1119,7 @@ msgstr "Disegna le luci di fusione: texture di luce proiettate e fuse sulle supe
 
 msgctxt "#30276"
 msgid "Choose the desired frame rate. Auto follows the rate the frontend targets, including a VR headset's refresh once its session runs, so the sound and game speed match it."
-msgstr "Scegli il frame rate desiderato."
+msgstr "Scegli il frame rate desiderato. Auto segue la frequenza a cui punta il frontend, compresa quella di aggiornamento di un visore VR una volta avviata la sessione, così audio e velocità di gioco vi corrispondono."
 
 msgctxt "#30277"
 msgid "24-bit is the standard XRGB8888 output. 30-bit Color (HDR) renders into a 10-bit surface and emits HDR10 (PQ, Rec.2020): use with the frontend's HDR output enabled on an HDR display, and with a video driver that can present one. Most can, including the gl driver on Windows, which accepts it and converts to an scRGB backbuffer. If a driver does refuse it, the core runs the 24-bit tone-mapped path so the display transform still applies. The conversion honors the frontend's paper white, peak luminance, and Colour Boost settings, and dithers the 10-bit quantization. 24-bit tone-mapped runs that same scene pipeline - curves, bloom, every enhancement - encoded to the stock 24-bit surface: the full transform family on any SDR display, with no HDR frontend support needed. 16-bit float scRGB hands the frontend the transformed scene as linear light (Rec.709, 1.0 = 80 nits) in a half-float surface: no PQ curve and no dither on the way out, with the frontend converting to its display. It needs a frontend that offers the surface; one that does not gets HDR10, and failing that the tone-mapped path."
@@ -1139,7 +1139,7 @@ msgstr "Risoluzione delle particelle"
 
 msgctxt "#30281"
 msgid "Draws particle systems (smoke, steam, fire, sparks) at half the scene's width and height and blends them onto it in one pass, a quarter of the fill cost where particles pile up. Where the scene's depth breaks behind a particle - an edge in front of it - those pixels are drawn again at full resolution, so particles stay sharp against geometry. With Supersampling this shades particles at the output resolution. 'Half' is close to 'Full' but not identical: soft gradients can differ by a step or two. Needs a scene target the core owns (Supersampling or 30-bit HDR on OpenGL, any Vulkan setup); elsewhere particles draw at full resolution. Live-switchable."
-msgstr "Disegna i sistemi di particelle (fumo, vapore, fuoco, scintille) a metà larghezza e altezza della scena e li fonde su di essa in un solo passaggio, con un quarto del costo di riempimento dove le particelle si accumulano. Dove la profondità della scena si interrompe dietro una particella (un bordo davanti ad essa), quei pixel vengono ridisegnati a piena risoluzione, così le particelle restano nitide contro la geometria. Con il supercampionamento le particelle vengono ombreggiate alla risoluzione di uscita. 'Metà' è vicino a 'Piena' ma non identico: i gradienti morbidi possono differire di uno o due livelli. Richiede un target di scena posseduto dal core (supercampionamento o HDR a 30 bit su OpenGL, qualsiasi configurazione Vulkan); altrove le particelle vengono disegnate a piena risoluzione. Modificabile in tempo reale."
+msgstr "Disegna i sistemi di particelle (fumo, vapore, fuoco, scintille) a metà larghezza e altezza della scena e li fonde su di essa in un solo passaggio, con un quarto del costo di riempimento dove le particelle si accumulano. Dove la profondità della scena si interrompe dietro una particella (un bordo davanti ad essa), quei pixel vengono ridisegnati a piena risoluzione, così le particelle restano nitide contro la geometria. Con il supercampionamento le particelle vengono ombreggiate alla risoluzione di uscita. 'Metà' è vicino a 'Completo' ma non identico: i gradienti morbidi possono differire di uno o due livelli. Richiede un target di scena posseduto dal core (supercampionamento o HDR a 30 bit su OpenGL, qualsiasi configurazione Vulkan); altrove le particelle vengono disegnate a piena risoluzione. Modificabile in tempo reale."
 
 msgctxt "#30282"
 msgid "Full"
@@ -1151,7 +1151,7 @@ msgstr "Metà"
 
 msgctxt "#30284"
 msgid "Overrides the peak brightness the frontend reports. 'Display' takes the peak the panel itself reports, when the frontend knows it. ACES 2.0's tone scale is parameterised by this single number and rebuilds when it moves, so it retargets the whole transform rather than just scaling the output - mid grey lands on 10.0 nits at a 100 nit peak, 14.5 at 1000 and 17.8 at 10000, with the roll-off adjusting to match. Leave on Auto unless the frontend reports nothing, in which case it falls back to 1000, or unless your display's real peak differs from what it claims. Only the full ACES 2.0 transform uses it; the other roll-offs have no notion of an absolute peak. HDR10 output only: the 24-bit tone-mapped mode fixes the display at the 100-nit SDR reference."
-msgstr "Sostituisce la luminosità di picco riportata dal frontend. 'Display' prende il picco riportato dal pannello stesso, quando il frontend lo conosce. La scala tonale di ACES 2.0 è parametrizzata da questo singolo numero e viene ricostruita quando cambia, perciò reimposta l'intera trasformazione invece di scalare soltanto l'uscita: il grigio medio cade a 10,0 nit con un picco di 100 nit, a 14,5 con 1000 e a 17,8 con 10000, con il roll-off che si adatta di conseguenza. Lascia auto a meno che il frontend non riporti nulla, nel qual caso si ripiega su 1000, o a meno che il picco reale del tuo display non differisca da quello dichiarato. Lo usa solo la trasformazione ACES 2.0 completa; gli altri roll-off non hanno il concetto di picco assoluto. Solo uscita HDR10: la modalità a 24 bit con tone mapping fissa il display al riferimento SDR di 100 nit."
+msgstr "Sostituisce la luminosità di picco riportata dal frontend. 'Display' prende il picco riportato dal pannello stesso, quando il frontend lo conosce. La scala tonale di ACES 2.0 è parametrizzata da questo singolo numero e viene ricostruita quando cambia, perciò ridefinisce l'intera trasformazione invece di scalare soltanto l'uscita: il grigio medio cade a 10,0 nit con un picco di 100 nit, a 14,5 con 1000 e a 17,8 con 10000, con il roll-off che si adatta di conseguenza. Lascia Auto a meno che il frontend non riporti nulla, nel qual caso si ripiega su 1000, o a meno che il picco reale del tuo display non differisca da quello dichiarato. Lo usa solo la trasformazione ACES 2.0 completa; gli altri roll-off non hanno il concetto di picco assoluto. Solo uscita HDR10: la modalità a 24 bit con tone mapping fissa il display al riferimento SDR di 100 nit."
 
 msgctxt "#30285"
 msgid "Display (the panel's reported peak)"
