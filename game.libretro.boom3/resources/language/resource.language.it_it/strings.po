@@ -213,10 +213,6 @@ msgctxt "#30049"
 msgid "Rebuild moving lights' shadow volumes every rendered frame at the interpolated light position. Removes per-tic shadow popping from rotating/swinging lights at output rates above 60 fps, at some CPU cost. No effect at 60 fps."
 msgstr "Ricostruisce a ogni fotogramma renderizzato i volumi d'ombra delle luci in movimento alla posizione interpolata della luce. Elimina lo scatto delle ombre a ogni tic nelle luci rotanti/oscillanti con frequenze di uscita superiori a 60 fps, a costo di un po' di CPU. Nessun effetto a 60 fps."
 
-msgctxt "#30050"
-msgid "Choose the desired frame rate."
-msgstr "Scegli il frame rate desiderato."
-
 msgctxt "#30051"
 msgid "Auto"
 msgstr "Auto"
@@ -325,10 +321,6 @@ msgctxt "#30077"
 msgid "96kHz"
 msgstr "96kHz"
 
-msgctxt "#30078"
-msgid "24-bit is the standard XRGB8888 output. 30-bit Color (HDR) renders into a 10-bit surface and emits HDR10 (PQ, Rec.2020): use with the frontend's HDR output enabled on an HDR display. The conversion honors the frontend's paper white, peak luminance, and Colour Boost settings, and dithers the 10-bit quantization. 24-bit tone-mapped runs that same scene pipeline - curves, bloom, every enhancement - encoded to the stock 24-bit surface: the full transform family on any SDR display, with no HDR frontend support needed."
-msgstr "24 bit è l'uscita standard XRGB8888. Colore a 30 bit (HDR) renderizza su una superficie a 10 bit ed emette HDR10 (PQ, Rec.2020): da usare con l'uscita HDR del frontend abilitata su un display HDR. La conversione rispetta le impostazioni del frontend per bianco carta, luminanza di picco e Colour Boost, ed esegue il dithering della quantizzazione a 10 bit. 24 bit con tone mapping esegue la stessa pipeline di scena (curve, bloom, ogni miglioramento) codificata nella superficie standard a 24 bit: l'intera famiglia di trasformazioni su qualsiasi display SDR, senza bisogno del supporto HDR nel frontend."
-
 msgctxt "#30079"
 msgid "24-bit (Standard)"
 msgstr "24 bit (standard)"
@@ -336,10 +328,6 @@ msgstr "24 bit (standard)"
 msgctxt "#30080"
 msgid "24-bit, tone-mapped"
 msgstr "24 bit, con tone mapping"
-
-msgctxt "#30081"
-msgid "30-bit Color (HDR)"
-msgstr "Colore a 30 bit (HDR)"
 
 msgctxt "#30082"
 msgid "Scene buffer depth in 30-bit HDR mode. 10-bit quantizes each additive light pass to 10-bit steps and caps accumulation at one stop of headroom via the encoding fold. FP16 (half-float) makes per-pass quantization effectively disappear and removes the accumulation ceiling entirely - light sums build unbounded and roll off only at output. 10-bit also leaves only 2 bits of destination alpha (4 levels instead of 256), so the handful of materials that blend against destination alpha band visibly; FP16 restores full alpha. FP16 costs double the scene buffer bandwidth and requires float render target support (any desktop GPU)."
@@ -529,10 +517,6 @@ msgctxt "#30128"
 msgid "Strong (4x)"
 msgstr "Forte (4x)"
 
-msgctxt "#30129"
-msgid "Overrides the peak brightness the frontend reports. ACES 2.0's tone scale is parameterised by this single number and rebuilds when it moves, so it retargets the whole transform rather than just scaling the output - mid grey lands on 10.0 nits at a 100 nit peak, 14.5 at 1000 and 17.8 at 10000, with the roll-off adjusting to match. Leave on Auto unless the frontend reports nothing, in which case it falls back to 1000, or unless your display's real peak differs from what it claims. Only the full ACES 2.0 transform uses it; the other roll-offs have no notion of an absolute peak. HDR10 output only: the 24-bit tone-mapped mode fixes the display at the 100-nit SDR reference."
-msgstr "Sostituisce la luminosità di picco riportata dal frontend. La scala tonale di ACES 2.0 è parametrizzata da questo singolo numero e viene ricostruita quando cambia, perciò ridefinisce l'intera trasformazione invece di scalare soltanto l'uscita: il grigio medio cade a 10,0 nit con un picco di 100 nit, a 14,5 con 1000 e a 17,8 con 10000, con il roll-off che si adatta di conseguenza. Lascia Auto a meno che il frontend non riporti nulla, nel qual caso si ripiega su 1000, o a meno che il picco reale del tuo display non differisca da quello dichiarato. Lo usa solo la trasformazione ACES 2.0 completa; gli altri roll-off non hanno il concetto di picco assoluto. Solo uscita HDR10: la modalità a 24 bit con tone mapping fissa il display al riferimento SDR di 100 nit."
-
 msgctxt "#30130"
 msgid "Auto (ask the frontend)"
 msgstr "Auto (chiedi al frontend)"
@@ -708,10 +692,6 @@ msgstr "-6 dB (massima gamma dinamica)"
 msgctxt "#30173"
 msgid "The viewing-environment compensation from the ACES 2.0 transform: dim is the reference assumption and the previous fixed behaviour; dark suits a lights-off room, average a bright one. Changing it re-solves the transform tables. Only affects the aces2full curve."
 msgstr "La compensazione dell'ambiente di visione della trasformazione ACES 2.0: 'dim' è il presupposto di riferimento e il comportamento fisso precedente; 'dark' si adatta a una stanza a luci spente, 'average' a una stanza luminosa. Cambiarla ricalcola le tabelle della trasformazione. Riguarda solo la curva aces2full."
-
-msgctxt "#30174"
-msgid "Which gamut the full ACES 2.0 transform compresses colour toward. Its gamut compression works by pulling out-of-range colour onto a boundary, so the boundary should be the one the display actually has. Most HDR displays are close to P3, which covers about 72% of Rec.2020 - leaving this at Rec.2020 on such a panel means the compression stops short and the panel clips the difference itself, which is the harsh clipping the transform exists to avoid. Rec.709 is for an SDR-gamut display. Only affects the full transform; no other roll-off has a gamut to limit to."
-msgstr "Verso quale gamut la trasformazione ACES 2.0 completa comprime il colore. La sua compressione del gamut funziona portando il colore fuori intervallo su un confine, quindi il confine dovrebbe essere quello che il display ha davvero. La maggior parte dei display HDR è vicina al P3, che copre circa il 72% del Rec.2020: lasciare Rec.2020 su un tale pannello significa che la compressione si ferma prima e il pannello taglia da sé la differenza, ed è proprio il taglio brusco che la trasformazione esiste per evitare. Rec.709 è per un display con gamut SDR. Riguarda solo la trasformazione completa; nessun altro roll-off ha un gamut a cui limitarsi."
 
 msgctxt "#30175"
 msgid "Rec.2020 (widest)"
@@ -1164,6 +1144,26 @@ msgstr "Verso quale gamut la trasformazione ACES 2.0 completa comprime il colore
 msgctxt "#30287"
 msgid "Auto (the display's, else P3-D65)"
 msgstr "Auto (quella del display, altrimenti P3-D65)"
+
+#~ msgctxt "#30050"
+#~ msgid "Choose the desired frame rate."
+#~ msgstr "Scegli il frame rate desiderato."
+
+#~ msgctxt "#30078"
+#~ msgid "24-bit is the standard XRGB8888 output. 30-bit Color (HDR) renders into a 10-bit surface and emits HDR10 (PQ, Rec.2020): use with the frontend's HDR output enabled on an HDR display. The conversion honors the frontend's paper white, peak luminance, and Colour Boost settings, and dithers the 10-bit quantization. 24-bit tone-mapped runs that same scene pipeline - curves, bloom, every enhancement - encoded to the stock 24-bit surface: the full transform family on any SDR display, with no HDR frontend support needed."
+#~ msgstr "24 bit è l'uscita standard XRGB8888. Colore a 30 bit (HDR) renderizza su una superficie a 10 bit ed emette HDR10 (PQ, Rec.2020): da usare con l'uscita HDR del frontend abilitata su un display HDR. La conversione rispetta le impostazioni del frontend per bianco carta, luminanza di picco e Colour Boost, ed esegue il dithering della quantizzazione a 10 bit. 24 bit con tone mapping esegue la stessa pipeline di scena (curve, bloom, ogni miglioramento) codificata nella superficie standard a 24 bit: l'intera famiglia di trasformazioni su qualsiasi display SDR, senza bisogno del supporto HDR nel frontend."
+
+#~ msgctxt "#30081"
+#~ msgid "30-bit Color (HDR)"
+#~ msgstr "Colore a 30 bit (HDR)"
+
+#~ msgctxt "#30129"
+#~ msgid "Overrides the peak brightness the frontend reports. ACES 2.0's tone scale is parameterised by this single number and rebuilds when it moves, so it retargets the whole transform rather than just scaling the output - mid grey lands on 10.0 nits at a 100 nit peak, 14.5 at 1000 and 17.8 at 10000, with the roll-off adjusting to match. Leave on Auto unless the frontend reports nothing, in which case it falls back to 1000, or unless your display's real peak differs from what it claims. Only the full ACES 2.0 transform uses it; the other roll-offs have no notion of an absolute peak. HDR10 output only: the 24-bit tone-mapped mode fixes the display at the 100-nit SDR reference."
+#~ msgstr "Sostituisce la luminosità di picco riportata dal frontend. La scala tonale di ACES 2.0 è parametrizzata da questo singolo numero e viene ricostruita quando cambia, perciò ridefinisce l'intera trasformazione invece di scalare soltanto l'uscita: il grigio medio cade a 10,0 nit con un picco di 100 nit, a 14,5 con 1000 e a 17,8 con 10000, con il roll-off che si adatta di conseguenza. Lascia Auto a meno che il frontend non riporti nulla, nel qual caso si ripiega su 1000, o a meno che il picco reale del tuo display non differisca da quello dichiarato. Lo usa solo la trasformazione ACES 2.0 completa; gli altri roll-off non hanno il concetto di picco assoluto. Solo uscita HDR10: la modalità a 24 bit con tone mapping fissa il display al riferimento SDR di 100 nit."
+
+#~ msgctxt "#30174"
+#~ msgid "Which gamut the full ACES 2.0 transform compresses colour toward. Its gamut compression works by pulling out-of-range colour onto a boundary, so the boundary should be the one the display actually has. Most HDR displays are close to P3, which covers about 72% of Rec.2020 - leaving this at Rec.2020 on such a panel means the compression stops short and the panel clips the difference itself, which is the harsh clipping the transform exists to avoid. Rec.709 is for an SDR-gamut display. Only affects the full transform; no other roll-off has a gamut to limit to."
+#~ msgstr "Verso quale gamut la trasformazione ACES 2.0 completa comprime il colore. La sua compressione del gamut funziona portando il colore fuori intervallo su un confine, quindi il confine dovrebbe essere quello che il display ha davvero. La maggior parte dei display HDR è vicina al P3, che copre circa il 72% del Rec.2020: lasciare Rec.2020 su un tale pannello significa che la compressione si ferma prima e il pannello taglia da sé la differenza, ed è proprio il taglio brusco che la trasformazione esiste per evitare. Rec.709 è per un display con gamut SDR. Riguarda solo la trasformazione completa; nessun altro roll-off ha un gamut a cui limitarsi."
 
 #~ msgctxt "#30020"
 #~ msgid "HDR Highlight Roll-Off"
